@@ -12,13 +12,14 @@
         height:1000px;
         padding:0px;
         margin:0px;
+        background-position:fixed;
     }
     header {
-        background:linear-gradient(to bottom, #000000, #171301, #000000);
+        background:linear-gradient(to bottom, #000000, #1c1c1c, #000000);
         padding:0px;
         padding-right:40px;
         padding-left:40px;
-        border-radius:7px;
+        border-radius:10px;
         text-align:left;
         font-weight:500;
         color:white;
@@ -28,17 +29,17 @@
         display:flex;
         align-items:center;
         justify-content:space-between;
-        gap:2rem;
+        box-shadow:0px 4px #c9a22a;
     }
     #WhiteLogo {
-        height:50px;
+        height:70px;
         width:auto;
         display:block;
+        margin-right:125px;
     }
     ul {
         list-style-type:none;
         display:flex;
-        background-color:black;
         padding:0;
         margin:0;
         justify-content:flex-end;
@@ -53,9 +54,15 @@
         font-weight:700;
         font-size:20px;
         padding: 10px 10px;
+        transition:0.1s;
     }
     ul li a:hover {
-        color:grey;
+        color:rgb(235, 235, 235);
+        transform:scale(1.08);
+        text-shadow:0px 0px 3px #e7c354;
+    }
+    #quote {
+        color:white;
     }
 
 </style>
@@ -66,13 +73,12 @@
     <img id="WhiteLogo" src="Annihilation Simplified White Logo.png">
 <nav> 
 <ul>
-<li><a>Meet The Team</a></li>
+<li><a src="">Meet The Team</a></li>
 <li><a>Our Goal</a></li>
-<li><a>Contact Us</a></li>
 <li><a>Shoutouts</a></li>
+<li><a>Contact Us</a></li>
 </ul>
 </nav>
 </header>
-
 </body>
 </html>
